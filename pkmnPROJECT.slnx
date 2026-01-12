@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pkmnPROJECT/pkmnPROJECT.vcxproj" Id="45dc0440-cb20-4211-9108-3d25f7011b6f" />
+</Solution>
